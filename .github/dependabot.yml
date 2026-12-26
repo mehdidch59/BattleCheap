@@ -9,3 +9,7 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "daily"
+    ignore:
+      # react-scripts 5 / eslint-config-react-app 7 require ESLint 8.
+      - dependency-name: "eslint"
+        versions: [">=9.0.0"]
